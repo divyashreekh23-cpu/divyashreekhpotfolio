@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divyashree K. H. | Full Stack Developer Portfolio</title>
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Portfolio of Divyashree K. H., a passionate Full Stack Developer and BCA graduate from Bengaluru. Explore projects, skills, education, and contact details.">
+    <meta name="keywords" content="Divyashree K. H., Full Stack Developer, BCA Graduate, Bengaluru, Web Development, Java, SQL, Portfolio">
+    <meta name="author" content="Divyashree K. H.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor Glow Effect -->
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo" aria-label="Divyashree K. H. Home">
+                <span class="logo-text">DIVYASHREE</span><span class="logo-dot">.</span>
+            </a>
+            
+            <nav class="nav" id="nav-menu" aria-label="Main Navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#education" class="nav-link">Education</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark theme">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="nav-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-gradients">
+                <div class="gradient-sphere blob-1"></div>
+                <div class="gradient-sphere blob-2"></div>
+            </div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge fade-in">Available for Opportunities</div>
+                    <h1 class="hero-title fade-in">
+                        Hi, I am <span class="highlight-text">Divyashree K. H.</span>
+                    </h1>
+                    <h2 class="hero-subtitle fade-in">Full Stack Developer | BCA Graduate</h2>
+                    <p class="hero-description fade-in">
+                        Creating responsive, high-performance web applications with clean code and intuitive user interfaces.
+                    </p>
+                    <div class="hero-actions fade-in">
+                        <a href="#contact" class="btn btn-primary">Contact Me <i class="fa-solid fa-paper-plane"></i></a>
+                        <a href="#projects" class="btn btn-secondary">View Projects <i class="fa-solid fa-arrow-down"></i></a>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in">
+                    <div class="hero-visual-card">
+                        <div class="card-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="file-name">developer.js</span>
+                        </div>
+                        <div class="card-body">
+                            <pre><code><span class="keyword">const</span> <span class="variable">developer</span> = {
+  name: <span class="string">'Divyashree K. H.'</span>,
+  role: <span class="string">'Full Stack Developer'</span>,
+  degree: <span class="string">'BCA'</span>,
+  location: <span class="string">'Bengaluru, KA'</span>,
+  skills: [
+    <span class="string">'HTML5'</span>, <span class="string">'CSS3'</span>, <span class="string">'JS'</span>,
+    <span class="string">'Java'</span>, <span class="string">'Python'</span>, <span class="string">'SQL'</span>
+  ],
+  passion: <span class="string">'Building web apps'</span>
+};</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-down" aria-label="Scroll to About Section">
+                <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">Who I Am</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-line"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text-wrapper scroll-reveal">
+                        <p class="about-lead">
+                            I am a Bachelor of Computer Applications (BCA) graduate passionate about web development and software engineering.
+                        </p>
+                        <p class="about-text">
+                            I enjoy learning new technologies and building responsive web applications. I am seeking an entry-level Full Stack Developer role where I can apply my technical skills, solve real-world problems, and continue learning from experienced professionals.
+                        </p>
+                        <p class="about-text">
+                            With a strong foundation in both front-end technologies and database design, I love bridging the gap between design and development, ensuring that everything I build is optimized for performance, scalability, and accessibility.
+                        </p>
+                        <div class="personal-info-grid">
+                            <div class="info-item">
+                                <span class="info-label"><i class="fa-solid fa-location-dot"></i> Location</span>
+                                <span class="info-value">Shivaji Nagar, Bengaluru, Karnataka</span>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label"><i class="fa-solid fa-language"></i> Languages</span>
+                                <span class="info-value">English, Kannada</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-metrics scroll-reveal">
+                        <div class="metric-card">
+                            <div class="metric-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                            <div class="metric-content">
+                                <span class="metric-num">BCA</span>
+                                <span class="metric-label">Graduate (2024)</span>
+                            </div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon"><i class="fa-solid fa-code"></i></div>
+                            <div class="metric-content">
+                                <span class="metric-num">Full Stack</span>
+                                <span class="metric-label">Training & Projects</span>
+                            </div>
+                        </div>
+                        <div class="metric-card animate-pulse-border">
+                            <div class="metric-icon"><i class="fa-solid fa-circle-nodes"></i></div>
+                            <div class="metric-content">
+                                <span class="metric-num">SDLC</span>
+                                <span class="metric-label">Knowledge & Teamwork</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding section-bg-alt">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">What I Excel At</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skills-category-card scroll-reveal">
+                        <div class="card-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3 class="category-title">Front-End Development</h3>
+                        
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">HTML5</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--width: 90%;"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">CSS3</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--width: 85%;"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">JavaScript</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--width: 80%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category-card scroll-reveal">
+                        <div class="card-icon"><i class="fa-solid fa-server"></i></div>
+                        <h3 class="category-title">Back-End & Database</h3>
+                        
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Java</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--width: 75%;"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Python</span>
+                                    <span class="skill-percentage">70%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--width: 70%;"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">SQL</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--width: 80%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-category-card scroll-reveal">
+                        <div class="card-icon"><i class="fa-solid fa-toolbox"></i></div>
+                        <h3 class="category-title">Other & Tools</h3>
+                        
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Basic Full Stack Development</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--width: 75%;"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span class="skill-name">Microsoft Office</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" style="--width: 90%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">Academic Background</span>
+                    <h2 class="section-title">Education</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="timeline-container">
+                    <div class="timeline-item scroll-reveal">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date"><i class="fa-solid fa-calendar-days"></i> Graduated: 2024</span>
+                            <h3 class="timeline-title">Bachelor of Computer Applications (BCA)</h3>
+                            <h4 class="timeline-subtitle">UCW College, Malleshwaram, Bengaluru</h4>
+                            <p class="timeline-description">
+                                Completed professional undergraduate degree with focus on computer applications, software engineering, databases, and programming concepts.
+                            </p>
+                            <div class="timeline-highlight">
+                                <span class="highlight-label">CGPA:</span>
+                                <span class="highlight-val">7.12 / 10</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section section-padding section-bg-alt">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">Professional Training</span>
+                    <h2 class="section-title">Experience</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="experience-container">
+                    <div class="experience-card scroll-reveal">
+                        <div class="exp-header">
+                            <div class="exp-title-block">
+                                <h3 class="exp-title">Internship / Training</h3>
+                                <h4 class="exp-company">Sathva Company</h4>
+                            </div>
+                            <span class="exp-date"><i class="fa-solid fa-calendar-day"></i> Completed</span>
+                        </div>
+                        <ul class="exp-bullets">
+                            <li>
+                                <div class="bullet-icon"><i class="fa-solid fa-circle-check"></i></div>
+                                <span class="bullet-text">Learned programming fundamentals, laying a solid foundation for software design and modular coding practices.</span>
+                            </li>
+                            <li>
+                                <div class="bullet-icon"><i class="fa-solid fa-circle-check"></i></div>
+                                <span class="bullet-text">Gained a deep understanding of the Software Development Life Cycle (SDLC), including requirements analysis, system design, testing, and deployment.</span>
+                            </li>
+                            <li>
+                                <div class="bullet-icon"><i class="fa-solid fa-circle-check"></i></div>
+                                <span class="bullet-text">Collaborated efficiently in a team environment, practicing version control concepts, active communication, and pair programming.</span>
+                            </li>
+                            <li>
+                                <div class="bullet-icon"><i class="fa-solid fa-circle-check"></i></div>
+                                <span class="bullet-text">Developed strong problem-solving skills by identifying bugs, optimizing algorithms, and resolving database queries.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">My Work</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card scroll-reveal">
+                        <div class="project-image-placeholder">
+                            <div class="project-art gradient-1">
+                                <i class="fa-solid fa-globe"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Full Stack Web Application</h3>
+                            <p class="project-description">
+                                Built a fully responsive web application with clean, interactive front-end designs and integrated back-end processes, focusing heavily on user experience.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Backend Integration</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card scroll-reveal">
+                        <div class="project-image-placeholder">
+                            <div class="project-art gradient-2">
+                                <i class="fa-solid fa-database"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Student Management System</h3>
+                            <p class="project-description">
+                                Developed a database application to execute basic CRUD operations on student records, greatly improving data handling efficiency.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Java</span>
+                                <span class="tag">SQL</span>
+                                <span class="tag">Database Design</span>
+                                <span class="tag">CRUD Operations</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding section-bg-alt">
+            <div class="container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-block scroll-reveal">
+                        <h3 class="info-title">Let's Connect</h3>
+                        <p class="info-desc">
+                            Feel free to reach out to me for job opportunities, collaborations, or simply to say hello. I'd love to hear from you!
+                        </p>
+                        
+                        <div class="contact-cards-list">
+                            <a href="mailto:imdivya14@gmail.com" class="contact-detail-card">
+                                <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Email Me</span>
+                                    <span class="detail-value">imdivya14@gmail.com</span>
+                                </div>
+                                <div class="detail-action"><i class="fa-solid fa-chevron-right"></i></div>
+                            </a>
+
+                            <a href="tel:+914581768212" class="contact-detail-card">
+                                <div class="detail-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Call Me</span>
+                                    <span class="detail-value">+91 4581768212</span>
+                                </div>
+                                <div class="detail-action"><i class="fa-solid fa-chevron-right"></i></div>
+                            </a>
+
+                            <div class="contact-detail-card no-hover">
+                                <div class="detail-icon"><i class="fa-solid fa-location-crosshairs"></i></div>
+                                <div class="detail-content">
+                                    <span class="detail-label">Location</span>
+                                    <span class="detail-value">Shivaji Nagar, Bengaluru, Karnataka, India</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-block scroll-reveal">
+                        <form id="portfolio-contact-form" class="contact-form" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form-name">Name <span class="required">*</span></label>
+                                    <div class="input-wrapper">
+                                        <input type="text" id="form-name" name="name" required placeholder="John Doe">
+                                        <i class="fa-regular fa-user input-icon"></i>
+                                    </div>
+                                    <span class="error-msg" id="name-error">Please enter your name</span>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form-email">Email <span class="required">*</span></label>
+                                    <div class="input-wrapper">
+                                        <input type="email" id="form-email" name="email" required placeholder="john@example.com">
+                                        <i class="fa-regular fa-envelope input-icon"></i>
+                                    </div>
+                                    <span class="error-msg" id="email-error">Please enter a valid email address</span>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="form-message">Message <span class="required">*</span></label>
+                                    <div class="input-wrapper">
+                                        <textarea id="form-message" name="message" required placeholder="Your message here..." rows="5"></textarea>
+                                    </div>
+                                    <span class="error-msg" id="message-error">Please enter your message</span>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                                <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+
+                            <!-- Toast/Notification for Success/Error -->
+                            <div id="form-toast" class="form-toast">
+                                <span class="toast-message">Message sent successfully!</span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">DIVYASHREE.</a>
+                <p class="footer-tagline">Full Stack Developer | BCA Graduate</p>
+            </div>
+            
+            <div class="footer-divider"></div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">&copy; 2026 Divyashree K. H. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="mailto:imdivya14@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="tel:+914581768212" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
